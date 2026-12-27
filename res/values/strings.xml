@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻桌面</string>
+    <string name="search_hint">搜索应用</string>
+    <string name="empty_search">没有找到应用</string>
+    <string name="empty_apps">没有可启动的应用</string>
+    <string name="set_default">设为默认桌面</string>
+    <string name="launch_failed">应用不可用</string>
+    <string name="details_failed">无法打开应用信息</string>
+    <string name="settings_failed">无法打开系统设置</string>
+    <string name="settings">设置</string>
+    <string name="settings_title">桌面设置</string>
+    <string name="back">返回</string>
+    <string name="section_layout">布局</string>
+    <string name="icon_size">图标大小</string>
+    <string name="desktop_columns">桌面列数</string>
+    <string name="show_wallpaper">显示壁纸</string>
+    <string name="wallpaper_dim">壁纸变暗</string>
+    <string name="section_appearance">外观</string>
+    <string name="md3">MD3 设计</string>
+    <string name="md3_desc">Material 3 风格与圆角组件</string>
+    <string name="monet">莫奈取色</string>
+    <string name="monet_desc">从壁纸取色（Android 8.1+，12+ 使用系统取色）</string>
+    <string name="section_icons">图标包</string>
+    <string name="icon_pack">图标包</string>
+    <string name="system_icons">系统图标</string>
+    <string name="choose_icon_pack">选择图标包</string>
+    <string name="no_icon_packs">未发现已安装的图标包</string>
+    <string name="settings_footer">更改在返回桌面后生效；列数较多时图标会按列宽自动缩小。图标包读取 ADW 风格的 appfilter.xml，未适配的应用使用原图标。</string>
+    <string name="icon_size_value">%1$d dp</string>
+    <string name="columns_value">%1$d 列</string>
+    <string name="auto_columns">自动（%1$d 列）</string>
+    <string name="percent_value">%1$d%%</string>
+</resources>
