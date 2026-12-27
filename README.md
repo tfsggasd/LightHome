@@ -50,3 +50,7 @@ KEY_STORE_PASS=your-keystore-password \
 产物：`build/LightHome-1.1.apk`
 
 包名：`com.mini.lighthome`，minSdk 21，targetSdk 33。
+
+## 许可证
+
+本项目基于 [Apache License 2.0](LICENSE) 发布。
